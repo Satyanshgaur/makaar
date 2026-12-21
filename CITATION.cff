@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "makaar: offline handwriting and print to LaTeX, Markdown and Word"
+type: software
+authors:
+  - family-names: Gaur
+    given-names: Satyansh
+    email: satyanshgaur0@gmail.com
+    website: "https://satyansh.indevs.in"
+repository-code: "https://github.com/Satyanshgaur/makaar"
+url: "https://satyansh.indevs.in/projects"
+abstract: "Offline notes-to-LaTeX/Markdown/Word converter: photos of handwritten or printed pages in, real equations out. Runs on your laptop; nothing is uploaded."
+keywords:
+  - ocr
+  - handwriting-recognition
+  - latex
+  - rust
+  - tauri
+  - llama-cpp
+  - paddleocr
+  - offline
+license: Apache-2.0
